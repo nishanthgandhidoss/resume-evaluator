@@ -1,6 +1,6 @@
 # Resume Evaluator
 
-A comprehensive resume evaluation system that uses OpenAI LLM, LangGraph, FastAPI, and Streamlit to evaluate candidate resumes against job descriptions.
+A comprehensive resume evaluation system that uses OpenAI LLM, LangGraph, FastAPI, and Streamlit to evaluate candidate resumes against job descriptions provided as input.
 
 ## Features
 
